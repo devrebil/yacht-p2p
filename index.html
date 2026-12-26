@@ -91,6 +91,17 @@ input{border:0;border-bottom:2px solid var(--ink);background:transparent;padding
 #turnTxt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}@media(max-width:480px){#top button{padding:0 4px;font-size:14px}#turnTxt{font-size:16px}#clock{padding:4px 8px;font-size:14px}#bSnd,#bShk{width:32px}}
 
 #m3{height:18px;border-radius:9px;border:3px solid #06292d;background:#0a4a50;overflow:hidden}#m3 i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd23f,#ff8a3d)}#m3.ex{width:220px;margin:auto}
+#bChat{display:none;position:relative;width:32px}.room #bChat{display:block}#bChat svg{display:block;margin:auto}#bChat em,#bLChat em{font-style:normal;background:var(--coral);color:#fff;border-radius:10px;min-width:19px;height:19px;padding:0 4px;font-size:12px;line-height:19px;font-weight:700;text-align:center}#bChat em{position:absolute;right:-3px;top:0}#bChat em[hidden],#bLChat em[hidden]{display:none}#bLChat em{display:inline-block;margin-left:6px}#bChat.vo{color:#7dffb0!important}#bLChat.vo{box-shadow:inset 0 0 0 3px #38b26a}
+@media(max-width:480px){.room #bPRule{font-size:0!important;width:26px}.room #bPRule::before{content:"?";font-size:21px;font-weight:700}}
+#talkBk{position:fixed;inset:0;z-index:13;background:#06292d4d}#talk{position:fixed;z-index:14;left:0;right:0;bottom:0;margin:auto;max-width:560px;max-height:68vh;background:var(--paper);color:var(--ink);border-radius:20px 20px 0 0;display:flex;flex-direction:column;box-shadow:0 -8px 30px #06292d80;overflow:hidden}#talk[hidden],#talkBk[hidden]{display:none}@media(min-width:900px){#talk{right:16px;left:auto;width:380px;bottom:16px!important;border-radius:20px}#talkBk{background:none}}
+#talk header{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 18px;background:var(--sun)}#talk h2{font-size:22px;margin:0;flex:1}#talk #tkx{width:44px;min-height:44px;padding:0;font-size:28px;background:none}#tkn{font-size:14px;font-weight:700;background:var(--ink);color:#fff;border-radius:9px;padding:4px 10px}#tkn[hidden]{display:none}
+#tkv{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);flex:none}#tkv button{flex:1;min-height:44px;padding:0 10px;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--soft);color:var(--ink);white-space:nowrap}#tkv .go{background:#38b26a;color:#06292d}#tkv .bad{background:#ffd9d1}#tkv ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px;width:100%}#tkv li{display:flex;align-items:center;gap:5px;font-size:14px;background:var(--soft);border-radius:14px;padding:3px 10px;border:2px solid transparent}#tkv li i,#tkl b i{width:10px;height:10px;border-radius:50%;display:inline-block}#tkv li small{color:var(--mut)}#tkv li small:empty{display:none}#tkv li.tkg{border-color:#38b26a}#chips .tkg{box-shadow:0 0 0 3px #4be38d}
+#tkl{list-style:none;margin:0;padding:12px;overflow-y:auto;flex:1 1 auto;min-height:130px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}#tkl li{max-width:82%;align-self:flex-start;display:grid;gap:2px;justify-items:start}#tkl li b{font-size:13px;display:flex;align-items:center;gap:5px;color:var(--mut);font-weight:600}#tkl li span{background:var(--soft);border-radius:4px 15px 15px;padding:7px 12px;font-size:16px;line-height:1.4;overflow-wrap:anywhere}#tkl .me{align-self:flex-end;justify-items:end}#tkl .me span{background:var(--sun);border-radius:15px 4px 15px 15px}#tkl .bg span{background:none;font-size:40px;padding:0;line-height:1.15}#tkl .no{align-self:center;max-width:none;color:var(--mut);font-size:15px;margin:auto}
+#tkq{display:flex;gap:6px;overflow-x:auto;padding:8px 12px 4px;flex:none;scrollbar-width:none}#tkq::-webkit-scrollbar{display:none}#tkq button{flex:none;min-height:40px;padding:0 13px;font-size:15px;border-radius:20px;background:var(--soft)}.kb #tkq,.kb #tkv{display:none!important}
+#tkf{display:flex;gap:8px;padding:6px 12px calc(12px + env(safe-area-inset-bottom));flex:none}#tkf input{flex:1;min-width:0;font-size:16px;min-height:46px;margin:0}#tkf button{min-height:46px;padding:0 18px;white-space:nowrap}
+.bub{position:fixed;z-index:12;max-width:min(230px,70vw);background:#fffdf7;color:#06292d;border-radius:13px;padding:6px 12px;font-size:15px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;box-shadow:0 4px 14px #06292d80;pointer-events:none;animation:lpop .3s cubic-bezier(.3,1.7,.5,1)}.bub::before{content:"";position:absolute;left:var(--ax);top:-6px;margin-left:-6px;border:6px solid transparent;border-top:0;border-bottom-color:#fffdf7}.bub.bg{font-size:34px;padding:2px 10px}.bub.out{opacity:0;transition:opacity .3s}
+@media(max-width:480px){.room #bQuit{font-size:0!important;width:26px}.room #bQuit::before{content:"←";font-size:20px;font-weight:700}.room #turnTxt{font-size:14px;letter-spacing:-.02em}.room #top{gap:1px}}
+@media(max-width:385px){.room #top button{padding:0 1px;font-size:13px}.room #turnTxt{font-size:13px}.room #clock{padding:4px 6px;font-size:13px}.room #bChat,.room #bShk,.room #bSnd{width:28px}}
 </style>
 </head>
 <body>
@@ -150,6 +161,7 @@ input{border:0;border-bottom:2px solid var(--ink);background:transparent;padding
   <div id="lopt"></div>
   <ul id="seats"></ul>
   <p id="lobbyMsg" style="margin:0" role="status"></p>
+  <button id="bLChat" aria-expanded="false">채팅·음성<em hidden></em></button>
   <div class="row"><button id="bLRule">게임 방법</button><button id="bAddBot">컴퓨터 추가</button><button class="go" id="bStart">시작하기</button></div>
   <button class="plain" id="bLeave">나가기</button>
 </main>
@@ -246,7 +258,7 @@ input{border:0;border-bottom:2px solid var(--ink);background:transparent;padding
 @media(min-width:860px){#play:not([data-g=yacht]){grid-template-columns:1fr}#play{grid-template-columns:1.25fr 1fr;gap:12px 20px;padding-top:16px}#top,#chips{grid-column:1/-1}#tray{max-height:none}#sheet{grid-row:3/5;grid-column:2;align-content:start}#sheet button,#sheet .bon{min-height:56px}#acts{align-self:start}}
 </style>
 <main id="play" hidden>
-  <div id="top"><button id="bQuit">나가기</button><b class="jua" id="turnTxt" role="status"></b><span id="clock" hidden></span><button id="bBoard" aria-expanded="false">점수판</button><button id="bPRule">설명</button><button id="bShk" aria-label="흔들어서 던지기" aria-pressed="false" hidden></button><button id="bSnd" aria-pressed="true">소리 켬</button></div>
+  <div id="top"><button id="bQuit" aria-label="나가기">나가기</button><b class="jua" id="turnTxt" role="status"></b><span id="clock" hidden></span><button id="bBoard" aria-expanded="false">점수판</button><button id="bPRule" aria-label="설명">설명</button><button id="bChat" aria-label="채팅" aria-expanded="false"></button><button id="bShk" aria-label="흔들어서 던지기" aria-pressed="false" hidden></button><button id="bSnd" aria-pressed="true">소리 켬</button></div>
   <div id="chips"></div>
   <div id="stage"></div>
   <div id="yz">
@@ -255,7 +267,7 @@ input{border:0;border-bottom:2px solid var(--ink);background:transparent;padding
   <div id="sheet"></div>
   </div>
 </main>
-<div id="shk" hidden><b class="jua">흔드는 중!</b><p>멈추면 던져요</p></div><div id="sideBk" hidden></div><aside id="side" aria-label="점수판" hidden><header><h2>점수판</h2><button id="sideX" aria-label="점수판 닫기">×</button></header><div id="sideB"></div></aside>
+<div id="shk" hidden><b class="jua">흔드는 중!</b><p>멈추면 던져요</p></div><div id="talkBk" hidden></div><section id="talk" aria-label="채팅" hidden><header><h2 class="jua">채팅</h2><span id="tkn" hidden>내 차례예요</span><button id="tkx" aria-label="채팅 닫기">×</button></header><div id="tkv"></div><ul id="tkl" aria-live="polite"></ul><div id="tkq"></div><form id="tkf"><input id="tki" maxlength="80" placeholder="메시지 쓰기" aria-label="메시지" autocomplete="off" enterkeyhint="send"><button class="go">보내기</button></form></section><div id="sideBk" hidden></div><aside id="side" aria-label="점수판" hidden><header><h2>점수판</h2><button id="sideX" aria-label="점수판 닫기">×</button></header><div id="sideB"></div></aside>
 <div id="th" hidden><canvas id="thc"></canvas><div id="thd"></div><b id="tht" class="jua"></b><b id="thr" class="jua"></b></div>
 <div id="ban" class="jua" aria-live="polite"></div>
 
@@ -1925,43 +1937,45 @@ const Net=(()=>{
   const mk=id=>id?new Peer(id,window.PEER_OPTS||{}):new Peer(window.PEER_OPTS||{});
   const pub=(s,i)=>{const p=R.pub(i);return{t:'state',you:i,s:{...p,players:p.players.map(({name,bot,on,w})=>({name:name==='나'?'방장':name,bot,on,w}))}}};
   const send=(c,m)=>{try{if(c&&c.open)c.send(m)}catch(e){console.warn('전송 실패',e)}};
-  const drop=(i)=>{const s=R.s;if(!s||!s.players[i])return;conns.delete(R.ids[i]);if(s.phase==='lobby'){s.players.splice(i,1);R.ids.splice(i,1)}else{s.players[i].on=false;R.gone[i]=Date.now()}R.push()};
+  const drop=(i)=>{const s=R.s;if(!s||!s.players[i])return;const gid=R.ids[i];conns.delete(gid);if(s.phase==='lobby'){s.players.splice(i,1);R.ids.splice(i,1)}else{s.players[i].on=false;R.gone[i]=Date.now()}R.push();Talk.gone(gid);Talk.sync()};
   function hostConn(c){let id=null;
     c.on('data',m=>{if(!m||typeof m!=='object'||!R.s)return;c.seen=Date.now();
       if(m.t==='hi'){const s=R.s;if(m.ver!==VER)return send(c,{t:'no',why:'게임 버전이 달라요. 새로고침해 주세요.'});id=String(m.id).slice(0,40);let i=R.ids.indexOf(id);if(i===0){id=null;return send(c,{t:'no',why:'방장과 같은 브라우저예요. 다른 기기나 시크릿 창에서 들어와 주세요.'})}
         if(i<0){if(s.phase!=='lobby'){id=null;return send(c,{t:'no',why:'이미 게임이 시작됐어요.'})}if(s.players.length>=GAMES[s.game].max){id=null;return send(c,{t:'no',why:'방이 가득 찼어요.'})}s.players.push({name:nm(m.name)||'손님',on:true});R.ids.push(id)}
         else s.players[i].on=true;
-        const o=conns.get(id);conns.set(id,c);if(o&&o!==c)o.close();R.push();R.auto()}
+        const o=conns.get(id);conns.set(id,c);if(o&&o!==c)o.close();R.push();Talk.hi(m=>send(c,m));R.auto()}
       else if(!id||conns.get(id)!==c)return;
       else if(R.ids.indexOf(id)<0)return;
+      else if(m.t==='chat'||m.t==='vc')Talk.host(id,m);
       else if(m.t==='act')R.act(R.ids.indexOf(id),m.a);
       else if(m.t==='bye'){drop(R.ids.indexOf(id));c.close()}
       else if(m.t==='ping')send(c,{t:'pong'})});
     c.on('close',()=>{if(id&&conns.get(id)===c)drop(R.ids.indexOf(id))});c.on('error',e=>console.warn('연결 오류',e))}
   function host(code,fresh){const my=++gen;let tries=0,live=0;return new Promise((ok,no)=>{const open=()=>{if(my!==gen)return;peer=mk(PRE+code);
-      peer.on('open',()=>{live=1;ok()});peer.on('connection',hostConn);
+      peer.on('open',()=>{live=1;ok()});peer.on('connection',hostConn);peer.on('call',c=>Talk.call(c));
       peer.on('disconnected',()=>setTimeout(()=>{if(my===gen&&peer&&!peer.destroyed&&peer.disconnected)try{peer.reconnect()}catch(e){console.warn(e)}},1500));
       peer.on('error',e=>{console.warn('방 연결 오류',e.type,e);if(e.type==='unavailable-id'&&tries++<20){/* 이미 쓰는 번호: 새 방은 바로 다른 번호로, 이어하는 방은 잠깐 기다려 본 뒤 바꿔요 */const sw=!live&&(fresh||tries>3);if(sw){R.code=code=newCode();if(!fresh){fresh=1;toast('쓰던 코드를 다른 방이 쓰고 있어서 새 코드로 열어요')}}peer.destroy();setTimeout(open,sw?100:2500)}else if(['network','server-error','socket-error','socket-closed','browser-incompatible','unavailable-id'].includes(e.type))no(e)})};open();
       clearInterval(beat);beat=setInterval(()=>{for(const[id,c]of conns)if(Date.now()-(c.seen||0)>14000){const i=R.ids.indexOf(id);c.close();if(conns.get(id)===c)drop(i)}},3000)})}
   function join(code,name){const my=++gen;let joined=false;return new Promise((ok,no)=>{
       const fail=e=>{if(!joined){stop();no(e)}};
       const retry=()=>{if(my!==gen||!joined)return;$('turnTxt').textContent='다시 연결하는 중';clearTimeout(again);again=setTimeout(dial,2500)};
-      const dial=()=>{if(my!==gen)return;if(peer)peer.destroy();up=null;peer=mk();const P=peer;
+      const dial=()=>{if(my!==gen)return;if(peer)peer.destroy();up=null;peer=mk();const P=peer;P.on('call',c=>Talk.call(c));
         P.on('error',e=>{console.warn('입장 오류',e.type,e);if(P!==peer)return;if(!joined)fail(new Error(e.type==='peer-unavailable'?'그 코드의 방을 못 찾았어요. 코드를 확인해 주세요.':'연결하지 못했어요. 인터넷 상태를 확인해 주세요.'));else retry()});
-        P.on('open',()=>{if(P!==peer)return;const c=P.connect(PRE+code,{reliable:true});
-          c.on('open',()=>{up=c;seen=Date.now();send(c,{t:'hi',id:uid,name,ver:VER})});
+        P.on('open',()=>{if(P!==peer)return;const c=P.connect(PRE+code,{reliable:true});/* 신호가 꼬여 안 열리면 새로 걸기 */setTimeout(()=>{if(my===gen&&P===peer&&!c.open&&up!==c)dial()},8000);
+          c.on('open',()=>{up=c;seen=Date.now();send(c,{t:'hi',id:uid,name,ver:VER});Talk.hello()});
           c.on('data',m=>{if(P!==peer||!m)return;seen=Date.now();if(m.t==='no'){const w=new Error(String(m.why).slice(0,80));if(joined){R.leave();toast(w.message)}else fail(w)}
+            else if(m.t==='chat'||m.t==='log'||m.t==='voice'){try{if(joined)Talk.got(m)}catch(e){console.error('채팅 데이터 오류',e)}}
             else if(m.t==='state'){try{const s=m.s,G=GAMES[s.game];if(!G)return;const pl=s.players.slice(0,6).map(p=>({w:p.w|0,name:nm(p.name)||'손님',bot:!!p.bot,on:!!p.on}));
                 R.me=Math.max(0,Math.min(pl.length-1,m.you|0));if(!joined){joined=true;R.mode='guest';R.code=code;ok()}
                 if(dlg.open&&s.phase!=='end'&&R.cur?.phase==='end')dlg.close();
                 R.take({game:s.game,lp:LP.clean(s.lp,pl.length),opt:optOf(s.game,s.opt),left:Math.max(0,Math.min(1e6,+s.left||0)),phase:['lobby','play','end'].includes(s.phase)?s.phase:'lobby',v:s.v|0,players:pl,g:s.g?G.clean(s.g,pl.length):null})}catch(e){console.error('받은 데이터 오류',e)}}});
           c.on('close',()=>{if(P===peer){up=null;retry()}})})};
-      dial();setTimeout(()=>{if(my===gen)fail(new Error('연결이 안 돼요. 다른 와이파이나 데이터로 바꿔서 해보세요.'))},18000);
+      dial();setTimeout(()=>{if(my===gen)fail(new Error('연결이 안 돼요. 다른 와이파이나 데이터로 바꿔서 해보세요.'))},25000);
       clearInterval(beat);beat=setInterval(()=>{if(!joined)return;send(up,{t:'ping'});if(up&&Date.now()-seen>14000){up=null;retry()}},4000)})}
-  function stop(){gen++;clearInterval(beat);clearTimeout(again);if(up)send(up,{t:'bye'});const p=peer;peer=null;up=null;conns.clear();if(p)setTimeout(()=>p.destroy(),200)}
+  function stop(){Talk.stop();gen++;clearInterval(beat);clearTimeout(again);if(up)send(up,{t:'bye'});const p=peer;peer=null;up=null;conns.clear();if(p)setTimeout(()=>p.destroy(),200)}
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&peer&&!peer.destroyed&&peer.disconnected)try{peer.reconnect()}catch(e){console.warn(e)}
     if(!document.hidden)for(const c of conns.values())c.seen=Date.now()});
-  return{load,host,join,stop,up:m=>send(up,m),cast(){R.ids.forEach((id,i)=>{const c=conns.get(id);if(c)send(c,pub(R.s,i))})},kick(i){const c=conns.get(R.ids[i]);if(c){send(c,{t:'no',why:'방장이 내보냈어요.'});conns.delete(R.ids[i]);setTimeout(()=>c.close(),300)}R.s.players.splice(i,1);R.ids.splice(i,1);R.push()}}
+  return{load,host,join,stop,up:m=>send(up,m),live:()=>!!(up&&up.open),pid:()=>peer?.id||'',call(k,s){try{return peer&&!peer.destroyed&&!peer.disconnected?peer.call(k,s):null}catch(e){console.warn('음성 걸기 실패',e);return null}},all(m){for(const c of conns.values())send(c,m)},cast(){R.ids.forEach((id,i)=>{const c=conns.get(id);if(c)send(c,pub(R.s,i))})},kick(i){const c=conns.get(R.ids[i]);if(c){send(c,{t:'no',why:'방장이 내보냈어요.'});conns.delete(R.ids[i]);setTimeout(()=>c.close(),300)}R.s.players.splice(i,1);R.ids.splice(i,1);R.push();Talk.sync()}}
 })();
 
 /* ───────── 첫 화면·게임 설정·대기실 ───────── */
@@ -2035,8 +2049,77 @@ const Shake=(()=>{let on=false,seen=false,H=[],pk=0,act=false,t0=0,lt=0,ck=0,coo
   /* 전에 켜 뒀으면 다시 켜요. 아이폰은 화면을 한 번 눌러야 허용을 물을 수 있어요 */
   if(has&&store.get('shake')){if(DeviceMotionEvent.requestPermission)addEventListener('click',()=>set(1,true),{once:true});else set(1,true)}
   return{mo}})();
+/* ───────── 채팅·음성 ─────────
+   글: 손님 → 방장 → 모두. 방장이 보낸 사람을 정해서 다른 사람인 척할 수 없어요.
+   음성: 켠 사람끼리 직접 연결해요. 방장은 누가 켰는지만 알려줘요. */
+const Talk=(()=>{const MAX=80,QK=['ㅋㅋㅋㅋ','나이스!','헐','빨리요~','미안!','한 판 더!'],EM=['👍','😂','😱','😭','😡','🎉'];
+  let log=[],nid=0,open=false,un=0,vm=new Map(),VL=[],st=null,mute=false,asking=false,calls=new Map(),wait_=[],ac=null,meA=null,vk='';const rate=new Map();
+  const room=()=>R.mode==='host'||R.mode==='guest',host=()=>R.mode==='host',tx=v=>typeof v==='string'?v.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g,' ').replace(/\s+/g,' ').trim().slice(0,MAX):'';
+  const mic=(off)=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>${off?'<path d="M4 3l16 18" stroke="#f0573f" stroke-width="3"/>':''}</svg>`;
+  $('bChat').innerHTML='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-4.500 4v-4H4z"/><path d="M8 9h8M8 12h5" stroke-linecap="round"/></svg><em hidden></em>';
+  $('tkq').innerHTML=QK.concat(EM).map(q=>`<button type="button">${q}</button>`).join('');
+  const nameOf=i=>{const p=R.cur?.players[i];return p?p.name==='나'&&host()&&!i?'방장':p.name:'친구'};
+  /* ── 글 ── */
+  const big=x=>/^(\p{Extended_Pictographic}|\uFE0F|\u200D){1,6}$/u.test(x);
+  const li=m=>{const mine=m.id===uidx();return`<li class="${mine?'me':''} ${big(m.x)?'bg':''}">${mine?'':`<b><i style="background:${COL[m.p]}"></i>${esc(m.n)}</b>`}<span>${esc(m.x)}</span></li>`};
+  const uidx=()=>uid.slice(0,8);
+  const draw=()=>{const L=$('tkl');L.innerHTML=log.length?log.map(li).join(''):'<li class="no">아직 대화가 없어요. 먼저 인사해 보세요!</li>';L.scrollTop=1e9};
+  const badge=()=>{for(const b of[$('bChat'),$('bLChat')]){const e=b.querySelector('em');e.hidden=!un;e.textContent=un>9?'9+':un}};
+  const bub=m=>{if(open)return;const c=$('play').hidden?null:document.querySelector(`#chips [data-p="${m.p}"]`);if(!c)return m.id===uidx()?0:toast(`${m.n}: ${m.x}`);
+    document.querySelectorAll(`.bub[data-p="${m.p}"]`).forEach(e=>e.remove());const e=document.createElement('div'),r=c.getBoundingClientRect();e.className='bub'+(big(m.x)?' bg':'');e.dataset.p=m.p;e.textContent=m.x;document.body.append(e);
+    const w=e.offsetWidth,x=Math.max(6,Math.min(innerWidth-w-6,r.left+r.width/2-w/2));e.style.left=x+'px';e.style.top=Math.max(6,r.bottom+7)+'px';e.style.setProperty('--ax',Math.max(12,Math.min(w-12,r.left+r.width/2-x))+'px');setTimeout(()=>e.classList.add('out'),3800);setTimeout(()=>e.remove(),4100)};
+  const add=m=>{log.push(m);if(log.length>60)log.shift();if(open)draw();else if(m.id!==uidx()){un++;badge()}bub(m);if(m.id!==uidx())tune([784,988])};
+  const okRate=id=>{const n=Date.now(),a=(rate.get(id)||[]).filter(t=>n-t<5000);if(a.length>=5){rate.set(id,a);return false}a.push(n);rate.set(id,a);return true};
+  /* 방장만: 확인해서 모두에게 전달 */
+  const post=(id,v)=>{const p=R.ids.indexOf(id),x=tx(v);if(p<0||!x||!okRate(id))return false;const m={p,n:nameOf(p),x,id:id.slice(0,8),k:++nid};Net.all({t:'chat',m});add(m);return true};
+  const say=v=>{const x=tx(v);if(!x||!room())return false;if(host()){if(!post(uid,x)){toast('조금 천천히 보내주세요');return false}return true}if(!Net.live()){toast('다시 연결하는 중이에요. 잠시 뒤에 보내주세요.');return false}if(!okRate('me')){toast('조금 천천히 보내주세요');return false}Net.up({t:'chat',x});return true};
+  const cln=m=>{const x=tx(m?.x);return x?{p:Math.max(0,Math.min(5,m.p|0)),n:nm(m.n)||'손님',x,id:String(m.id).slice(0,8),k:m.k|0}:null};
+  /* ── 음성 ── */
+  const pids=()=>VL.map(v=>v.pid),mine=()=>Net.pid(),end=k=>{const c=calls.get(k);if(!c)return;calls.delete(k);c.el?.remove();try{c.an?.src.disconnect()}catch(e){console.warn(e)}try{c.c.close()}catch(e){console.warn(e)}};
+  const meter=s=>{try{if(!ac)return null;const src=ac.createMediaStreamSource(s),a=ac.createAnalyser();a.fftSize=512;src.connect(a);return{a,src,b:new Uint8Array(512)}}catch(e){console.warn('소리 크기 측정 실패',e);return null}};
+  const loud=m=>{if(!m)return false;m.a.getByteTimeDomainData(m.b);let s=0;for(const v of m.b)s+=(v-128)**2;return Math.sqrt(s/m.b.length)>3};
+  const tries=new Map();
+  const wire=(k,c)=>{end(k);const o={c,ok:false,t:Date.now()};calls.set(k,o);
+    c.on('stream',s=>{if(calls.get(k)!==o||o.el)return;const el=o.el=document.createElement('audio');el.autoplay=true;el.setAttribute('playsinline','');el.srcObject=s;document.body.append(el);el.play().catch(e=>{console.warn('소리 재생 대기',e.name);addEventListener('pointerdown',()=>el.play().catch(x=>console.warn(x)),{once:true})});o.an=meter(s);o.ok=true;tries.delete(k);bar()});
+    const bad=()=>{if(calls.get(k)!==o)return;end(k);bar();if(st&&pids().includes(k)&&mine()<k){const n=(tries.get(k)||0)+1;tries.set(k,n);if(n<4)setTimeout(mesh,1500*n)}};
+    c.on('close',bad);c.on('error',e=>{console.warn('음성 연결 오류',e);bad()});c.peerConnection?.addEventListener('iceconnectionstatechange',()=>{if(c.peerConnection?.iceConnectionState==='failed')bad()});setTimeout(()=>{if(!o.ok)bad()},15000)};
+  /* 둘 중 번호가 앞선 쪽이 걸고, 다른 쪽이 받아요 */
+  const mesh=()=>{const me=mine(),on=st&&me&&pids().includes(me);for(const k of[...calls.keys()])if(!on||!pids().includes(k))end(k);if(!on)return bar();
+    wait_=wait_.filter(w=>{if(!w.c.open&&Date.now()-w.t>8000)return false;if(!pids().includes(w.c.peer))return true;w.c.answer(st);wire(w.c.peer,w.c);return false});
+    for(const k of pids())if(k!==me&&me<k&&!calls.has(k)&&(tries.get(k)||0)<4){const c=Net.call(k,st);if(c)wire(k,c)}bar()};
+  const sync=()=>{if(!host())return;for(const id of vm.keys())if(!R.ids.includes(id))vm.delete(id);VL=[...vm].map(([id,v])=>({p:R.ids.indexOf(id),pid:v.pid,m:v.m}));Net.all({t:'voice',L:VL});mesh()};
+  const tell=()=>{if(host()){if(st)vm.set(uid,{pid:mine(),m:mute});else vm.delete(uid);sync()}else Net.up({t:'vc',on:!!st,pid:mine(),m:mute})};
+  const off=()=>{if(st)st.getTracks().forEach(t=>t.stop());st=null;mute=false;try{meA?.src.disconnect()}catch(e){console.warn(e)}meA=null;wait_=[];tries.clear();for(const k of[...calls.keys()])end(k)};
+  async function join(){if(st||asking)return;if(!navigator.mediaDevices?.getUserMedia)return toast('이 브라우저는 음성을 못 써요. 크롬이나 사파리로 열어주세요.');asking=true;bar();
+    try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume?.();const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});if(!room()){s.getTracks().forEach(t=>t.stop());return}
+      st=s;meA=meter(s);s.getAudioTracks()[0].onended=()=>{if(st===s){off();tell();bar();toast('마이크가 꺼져서 음성을 나왔어요')}};tell()}
+    catch(e){console.warn('마이크 오류',e);toast(e.name==='NotAllowedError'?'마이크를 허용해야 음성을 쓸 수 있어요. 브라우저 설정에서 바꿀 수 있어요.':e.name==='NotFoundError'?'마이크를 못 찾았어요':'마이크를 켜지 못했어요')}
+    finally{asking=false;bar()}}
+  const setMute=v=>{if(!st)return;mute=v;st.getAudioTracks().forEach(t=>t.enabled=!v);tell();bar()};
+  function bar(){const n=VL.length,me=mine(),h=(st?`<button type="button" data-v="mute" class="${mute?'bad':'go'}" aria-pressed="${mute}">${mic(mute)}${mute?'마이크 켜기':'마이크 끄기'}</button><button type="button" data-v="off">음성 나가기</button>`:`<button type="button" data-v="on" ${asking?'disabled':''}>${mic()}${asking?'마이크 확인 중':n?`음성 참여하기 (${n}명 있어요)`:'음성으로 말하기'}</button>`)+(n?`<ul>${VL.map(v=>{const c=calls.get(v.pid),i=v.pid===me;return`<li data-p="${v.p}"><i style="background:${COL[v.p]}"></i>${esc(i?'나':nameOf(v.p))}<small>${v.m?'마이크 끔':!st||i||c?.ok?'':(tries.get(v.pid)||0)>=4?'연결 안 됨':'연결 중'}</small></li>`}).join('')}</ul>`:'');
+    if(h!==vk){vk=h;$('tkv').innerHTML=h}$('bChat').classList.toggle('vo',!!st&&!mute);$('bLChat').classList.toggle('vo',!!st&&!mute)}
+  $('tkv').onclick=e=>{const b=e.target.closest('[data-v]');if(!b||b.disabled)return;const v=b.dataset.v;if(v==='on')join();else if(v==='mute')setMute(!mute);else{off();tell();bar()}};
+  /* ── 창 ── */
+  const fit=()=>{const v=visualViewport;if(!open||!v)return;const k=Math.max(0,innerHeight-v.height-v.offsetTop);$('talk').style.bottom=k+'px';$('talk').style.maxHeight=(k>80?v.height-8:Math.min(v.height*.68,560))+'px';$('talk').classList.toggle('kb',k>80);$('tkl').scrollTop=1e9};
+  const show=v=>{open=v&&room();$('talk').hidden=$('talkBk').hidden=!open;for(const b of[$('bChat'),$('bLChat')])b.setAttribute('aria-expanded',open);if(open){un=0;badge();document.querySelectorAll('.bub').forEach(e=>e.remove());draw();vk='';bar();fit();if(matchMedia('(pointer:fine)').matches)$('tki').focus()}else $('tki').blur()};
+  $('bChat').onclick=$('bLChat').onclick=()=>show(!open);$('tkx').onclick=$('talkBk').onclick=()=>show(false);addEventListener('keydown',e=>{if(e.key==='Escape'&&open&&!dlg.open)show(false)});
+  if(window.visualViewport){visualViewport.addEventListener('resize',fit);visualViewport.addEventListener('scroll',fit)}
+  $('tkf').onsubmit=e=>{e.preventDefault();if(say($('tki').value))$('tki').value=''};$('tkq').onclick=e=>{const b=e.target.closest('button');if(b)say(b.textContent)};
+  setInterval(()=>{const r=room();document.body.classList.toggle('room',r);if(!r){if(open)show(false);return}
+    if(open){const s=R.cur,t=s?.phase==='play'&&R.G().turn(s.g)===R.me;$('tkn').hidden=!t}
+    if(!VL.length&&!document.querySelector('.tkg'))return;const me=mine(),on=new Set(VL.filter(v=>st&&!v.m&&loud(v.pid===me?meA:calls.get(v.pid)?.an)).map(v=>v.p));document.querySelectorAll('#chips [data-p],#tkv li').forEach(e=>e.classList.toggle('tkg',on.has(+e.dataset.p)))},160);
+  return{show,say,join,sync,
+    /* 방장이 받은 것 */
+    host(id,m){if(m.t==='chat')post(id,m.x);else if(m.t==='vc'){const pid=String(m.pid||'').slice(0,80);if(m.on&&/^[\w-]+$/.test(pid))vm.set(id,{pid,m:!!m.m});else vm.delete(id);sync()}},
+    hi(send){send({t:'log',L:log});sync()},gone(id){rate.delete(id);if(vm.delete(id))sync()},
+    /* 손님이 받은 것 */
+    got(m){if(m.t==='chat'){const x=cln(m.m);if(x)add(x)}else if(m.t==='log'&&Array.isArray(m.L)){log=m.L.slice(-60).map(cln).filter(Boolean);if(open)draw()}else if(m.t==='voice'&&Array.isArray(m.L)){VL=m.L.slice(0,6).filter(v=>v&&typeof v.pid==='string').map(v=>({p:Math.max(0,Math.min(5,v.p|0)),pid:v.pid.slice(0,80),m:!!v.m}));mesh()}},
+    hello(){for(const k of[...calls.keys()])end(k);tries.clear();if(st)tell()},
+    call(c){if(!st)return c.close();wait_.push({c,t:Date.now()});mesh()},
+    stop(){off();vm.clear();VL=[];log=[];un=0;badge();rate.clear();show(false);bar();document.querySelectorAll('.bub').forEach(e=>e.remove())},
+    get dbg(){return{log,VL,calls:[...calls].map(([k,o])=>[k,o.ok,o.c.peerConnection?.iceConnectionState,loud(o.an)]),on:!!st,un}}}})();
 
-window.__yc={Shake,combo,lmk,CA,CU,CT,ctile,cspot,peg,CSP,P3,R,Net,GAMES,pts,Tray,OM};
+window.__yc={Talk,Shake,combo,lmk,CA,CU,CT,ctile,cspot,peg,CSP,P3,R,Net,GAMES,pts,Tray,OM};
 }
 </script>
 </body>
